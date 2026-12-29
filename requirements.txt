@@ -1,0 +1,28 @@
+# ---------------------------------------------------------------------------
+# Gubby Dive — desktop computer-use agent
+# Python 3.11+  |  pip install -r requirements.txt
+# ---------------------------------------------------------------------------
+
+# Core desktop UI (Qt 6 widgets, SVG rendering, multimedia playback)
+PySide6>=6.6,<7
+
+# Networking (async HTTP for every provider)
+httpx>=0.27
+
+# Screen capture (60 FPS) + frame diffing
+mss>=9.0.1
+numpy>=1.26
+
+# Mouse & keyboard control + global kill switch (Esc + Esc)
+pyautogui>=0.9.54
+pynput>=1.7.6
+
+# Microphone capture with live level metering
+sounddevice>=0.4.6
+
+# Free neural voices (Edge TTS)
+edge-tts>=6.1.9
+
+# OPTIONAL — local, offline speech recognition (STT "Whisper Local").
+# Heavy download (~1 GB of models on first use); install only if you want it:
+#   pip install faster-whisper>=1.0.3
